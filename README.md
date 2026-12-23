@@ -1,3 +1,21 @@
+## SSSOM · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#sssom-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/sssom/) · [Publisher resource](https://github.com/mapping-commons/sssom)
+
+Simple Standard for Sharing Ontology Mappings. Document the relation, the identifiers on both sides and why the mapping was made.
+
+```mermaid
+flowchart LR
+    A["Mapping record"] -->|"links source"| B["Source concept"]
+    B -->|"maps to"| C["Target concept"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [mapping-commons/sssom](https://github.com/mapping-commons/sssom) at [`403ebdf9a1`](https://github.com/mapping-commons/sssom/commit/403ebdf9a1872edd2a2b0aaa5a3bf61f2178beb6). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 <!--[![DOI](https://zenodo.org/badge/13996/mapping-commons/sssom.svg)](https://zenodo.org/badge/latestdoi/13996/mapping-commons/sssom)-->
 
 # A Simple Standard for Sharing Ontological Mappings (SSSOM)
