@@ -4,6 +4,16 @@
 
 1.0.0 · 2024-08-09 · Mapping Commons. Generated OWL schema from the stable release. The project also publishes prereleases. [Publisher source](https://raw.githubusercontent.com/mapping-commons/sssom/v1.0.0/project/owl/sssom_schema.owl.ttl)
 
+<p align="center"><a href="https://thompson-axiomata.github.io/sssom/"><img src="https://raw.githubusercontent.com/thompson-axiomata/sssom/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of SSSOM, vocabulary"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/sssom/) · 15 classes, 50 properties |
+| **Persistent IRI** | <https://w3id.org/sssom/schema/> ([W3ID](https://w3id.org/)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/sssom> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/sssom/> |
+| **License** | [CC0 1.0 (schema), BSD-3-Clause (repository)](https://raw.githubusercontent.com/mapping-commons/sssom/v1.0.0/project/owl/sssom_schema.owl.ttl) |
+
 Simple Standard for Sharing Ontology Mappings. Document the relation, the identifiers on both sides and why the mapping was made.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [mapping-commons/sssom](https://github.com/mapping-commons/sssom) at [`9dd6a0e3e3`](https://github.com/mapping-commons/sssom/commit/9dd6a0e3e36d270a9dee81e24a78c66fe87dc4b3). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/sssom/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=sssom">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=sssom">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=sssom">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=sssom">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=sssom">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=sssom">Book a call</a></p>
 
 ---
 
