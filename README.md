@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [mapping-commons/sssom](https://github.com/mapping-commons/sssom) at [`9dd6a0e3e3`](https://github.com/mapping-commons/sssom/commit/9dd6a0e3e36d270a9dee81e24a78c66fe87dc4b3). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [mapping-commons/sssom](https://github.com/mapping-commons/sssom) at [`9dd6a0e3e3`](https://github.com/mapping-commons/sssom/commit/9dd6a0e3e36d270a9dee81e24a78c66fe87dc4b3). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
