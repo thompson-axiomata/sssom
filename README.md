@@ -1,8 +1,12 @@
-## SSSOM · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> SSSOM · Independent study guide
 
 [Explore SSSOM schema in WebVOWL](https://webvowl.thompsonaxiomata.com/#sssom-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#sssom-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/sssom/) · [Publisher resource](https://github.com/mapping-commons/sssom)
 
 1.0.0 · 2024-08-09 · Mapping Commons. Generated OWL schema from the stable release. The project also publishes prereleases. [Publisher source](https://raw.githubusercontent.com/mapping-commons/sssom/v1.0.0/project/owl/sssom_schema.owl.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="SSSOM architecture: containers, mapping, controlled values"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/sssom/"><img src="https://raw.githubusercontent.com/thompson-axiomata/sssom/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of SSSOM, vocabulary"></a></p>
 

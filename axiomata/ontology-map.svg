@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 883" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">SSSOM architecture</title>
+<desc id="d">Containers: Mapping registry, Mapping set, Mapping set reference; Mapping: Mapping, Entity reference; Controlled values: Entity type, Mapping cardinality, Predicate modifier</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">SSSOM</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">A simple standard for sharing ontology mappings</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">29 classes · 65 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Containers</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">How mappings are shipped</text>
+<rect x="24" y="409.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="409.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="443.0" font-size="18" fill="#23617a" font-weight="700">Mapping</text>
+<text x="46.0" y="466.0" font-size="13" fill="#4c5d69" font-weight="400">One row, one claim</text>
+<rect x="24" y="617.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="617.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="651.0" font-size="18" fill="#008881" font-weight="700">Controlled values</text>
+<text x="46.0" y="674.0" font-size="13" fill="#4c5d69" font-weight="400">Allowed answers</text>
+<path d="M827.0 541.0L827.0 564.0Q827.0 573.0 836.0 573.0L1166.0 573.0Q1175.0 573.0 1175.0 564.0L1175.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M827.0 541.0L827.0 564.0Q827.0 573.0 836.0 573.0L1166.0 573.0Q1175.0 573.0 1175.0 564.0L1175.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M662.0 308.0L662.0 389.8Q662.0 398.8 671.0 398.8L1156.0 398.8Q1165.0 398.8 1165.0 407.8L1165.0 429.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M662.0 308.0L662.0 389.8Q662.0 398.8 671.0 398.8L1156.0 398.8Q1165.0 398.8 1165.0 407.8L1165.0 429.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M590.0 308.0L590.0 329.2Q590.0 338.2 599.0 338.2L648.0 338.2Q657.0 338.2 657.0 347.2L657.0 564.0Q657.0 573.0 648.0 573.0L625.0 573.0Q616.0 573.0 616.0 582.0L616.0 637.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M590.0 308.0L590.0 329.2Q590.0 338.2 599.0 338.2L648.0 338.2Q657.0 338.2 657.0 347.2L657.0 564.0Q657.0 573.0 648.0 573.0L625.0 573.0Q616.0 573.0 616.0 582.0L616.0 637.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M791.0 541.0L791.0 596.0Q791.0 605.0 782.0 605.0L661.0 605.0Q652.0 605.0 652.0 614.0L652.0 637.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M791.0 541.0L791.0 596.0Q791.0 605.0 782.0 605.0L661.0 605.0Q652.0 605.0 652.0 614.0L652.0 637.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1010.0 308.0L1010.0 359.5Q1010.0 368.5 1019.0 368.5L1349.0 368.5Q1358.0 368.5 1358.0 359.5L1358.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1010.0 308.0L1010.0 359.5Q1010.0 368.5 1019.0 368.5L1349.0 368.5Q1358.0 368.5 1358.0 359.5L1358.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M974.0 308.0L974.0 329.2Q974.0 338.2 983.0 338.2L1192.0 338.2Q1201.0 338.2 1201.0 347.2L1201.0 429.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M974.0 308.0L974.0 329.2Q974.0 338.2 983.0 338.2L1192.0 338.2Q1201.0 338.2 1201.0 347.2L1201.0 429.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M626.0 308.0L626.0 359.5Q626.0 368.5 635.0 368.5L808.0 368.5Q817.0 368.5 817.0 377.5L817.0 429.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M626.0 308.0L626.0 359.5Q626.0 368.5 635.0 368.5L808.0 368.5Q817.0 368.5 817.0 377.5L817.0 429.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="962.0" y="562.0" width="78.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1001.0" y="577.5" font-size="13" fill="#8a4315" text-anchor="middle">author id</text>
+<rect x="871.0" y="387.8" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="913.5" y="403.2" font-size="13" fill="#8a4315" text-anchor="middle">creator id</text>
+<rect x="577.5" y="327.2" width="91.9" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="623.5" y="342.8" font-size="13" fill="#8a4315" text-anchor="middle">object type</text>
+<rect x="675.5" y="594.0" width="91.9" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="721.5" y="609.5" font-size="13" fill="#8a4315" text-anchor="middle">object type</text>
+<rect x="1100.1" y="357.5" width="167.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1184.0" y="373.0" font-size="13" fill="#8a4315" text-anchor="middle">mapping set references</text>
+<rect x="1014.0" y="327.2" width="147.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1087.5" y="342.8" font-size="13" fill="#8a4315" text-anchor="middle">mapping registry id</text>
+<rect x="685.9" y="357.5" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="721.5" y="373.0" font-size="13" fill="#8a4315" text-anchor="middle">mappings</text>
+<rect x="874.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M874.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="886.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Mapping registry</text>
+<text x="1098.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="886.0" y="250.0" font-size="13.5" fill="#19242d" >imports</text>
+<text x="886.0" y="271.0" font-size="13.5" fill="#19242d" >homepage</text>
+<text x="886.0" y="292.0" font-size="13.5" fill="#19242d" >mapping set references</text>
+<rect x="508.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M508.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="520.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Mapping set</text>
+<text x="732.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="520.0" y="250.0" font-size="13.5" fill="#19242d" >object match field</text>
+<text x="520.0" y="271.0" font-size="13.5" fill="#19242d" >issue tracker</text>
+<text x="520.0" y="292.0" font-size="13.5" fill="#19242d" >object preprocessing</text>
+<rect x="1240.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1240.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1252.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Mapping set reference</text>
+<text x="1464.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="1252.0" y="250.0" font-size="13.5" fill="#19242d" >last updated</text>
+<text x="1252.0" y="271.0" font-size="13.5" fill="#19242d" >mapping set group</text>
+<text x="1252.0" y="292.0" font-size="13.5" fill="#19242d" >mapping set id</text>
+<rect x="691.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Mapping</text>
+<text x="915.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="703.0" y="483.0" font-size="13.5" fill="#19242d" >reviewer id</text>
+<text x="703.0" y="504.0" font-size="13.5" fill="#19242d" >object source version</text>
+<text x="703.0" y="525.0" font-size="13.5" fill="#19242d" >object type</text>
+<rect x="1057.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Entity reference</text>
+<text x="1281.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<rect x="508.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M508.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="520.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Entity type</text>
+<text x="732.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="520.0" y="691.0" font-size="13.5" fill="#19242d" >rdf property</text>
+<text x="520.0" y="712.0" font-size="13.5" fill="#19242d" >rdfs class</text>
+<text x="520.0" y="733.0" font-size="13.5" fill="#19242d" >rdfs datatype</text>
+<rect x="874.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M874.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="886.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Mapping cardinality</text>
+<text x="1098.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="886.0" y="691.0" font-size="13.5" fill="#19242d" >0:1</text>
+<text x="886.0" y="712.0" font-size="13.5" fill="#19242d" >1:0</text>
+<text x="886.0" y="733.0" font-size="13.5" fill="#19242d" >1:1</text>
+<rect x="1240.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1240.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1252.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Predicate modifier</text>
+<text x="1464.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="1252.0" y="691.0" font-size="13.5" fill="#19242d" >Not</text>
+<text x="46.0" y="807.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 803.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="210.0" y="807.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="446.0" y="807.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 827.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="855.0" font-size="13" fill="#4c5d69" >Source: SSSOM 1.0.0</text>
+<text x="1712.0" y="855.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>
