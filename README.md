@@ -1,6 +1,6 @@
 ## SSSOM · Independent study guide
 
-[Explore SSSOM schema in WebVOWL](https://webvowl.thompsonaxiomata.com/#sssom-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#sssom-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/sssom/) · [Publisher resource](https://github.com/mapping-commons/sssom)
+[Explore SSSOM schema in WebVOWL](https://webvowl.thompsonaxiomata.com/#sssom-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#sssom-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/sssom/) · [Publisher resource](https://github.com/mapping-commons/sssom) · [Official documentation](https://mapping-commons.github.io/sssom/)
 
 1.0.0 · 2024-08-09 · Mapping Commons. Generated OWL schema from the stable release. The project also publishes prereleases. [Publisher source](https://raw.githubusercontent.com/mapping-commons/sssom/v1.0.0/project/owl/sssom_schema.owl.ttl)
 
