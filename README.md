@@ -53,6 +53,8 @@ SSSOM further provides a standard way to:
 
 Note that SSSOM is currently under development and subject to change. Please leave us a comment on the [issue tracker](https://github.com/OBOFoundry/SSSOM/issues) if you want to be involved. The full specification can be found [here](https://w3id.org/sssom/spec).
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## Citation
 
 If you have found SSSOM to be helpful in your work, please consider citing:
